@@ -1,0 +1,8 @@
+flask
+werkzeug
+pdfplumber
+pytesseract
+Pillow
+pdf2image
+python-docx
+gunicorn
